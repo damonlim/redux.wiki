@@ -1,3 +1,3 @@
 Index:
 
-Using Typescript in Saga select effect
+1. Using Typescript in Saga select effect
